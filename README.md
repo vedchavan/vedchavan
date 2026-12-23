@@ -1,6 +1,6 @@
-# Hi, I'm Ved Chavan 👋
+Hi, I'm Ved Chavan 👋
 
-**Data Analyst** turning messy raw datasets into clean, actionable business insights using **SQL (PostgreSQL)** and **Microsoft Excel**.
+Data Analyst turning messy raw datasets into clean, actionable business insights using SQL (PostgreSQL), Microsoft Excel, and Power BI
 
 ---
 
